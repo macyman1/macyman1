@@ -1,18 +1,16 @@
-# Meet Malaviya
-
-**Developer tools, Docker & Java**
+![Meet Malaviya (@macyman1) — Developer tools, Docker & Java](profile-banner.webp)
 
 I build tools for exploring codebases and share my experiments with Docker and Java.
 
-[Connect with me on LinkedIn](https://www.linkedin.com/in/meet-malaviya01/)
+**[Connect on LinkedIn ↗](https://www.linkedin.com/in/meet-malaviya01/)**
 
 ## Featured project
 
-### [RepoMapper](https://github.com/macyman1/repo-mapper)
+[![RepoMapper — Explore the repository](repomapper-card.png)](https://github.com/macyman1/repo-mapper)
 
 An interactive map of a GitHub repository. Follow imports in a dependency graph, open source files from graph nodes, and generate optional AI summaries for unfamiliar files.
 
-**Built with** Next.js · TypeScript · React Flow · Dagre
+`Next.js` `TypeScript` `React Flow` `Dagre`
 
 ## More from my GitHub
 
