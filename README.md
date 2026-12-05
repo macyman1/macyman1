@@ -1,16 +1,21 @@
-## Hi there 👋
+# Meet Malaviya
 
-<!--
-**macyman1/macyman1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Developer tools, Docker & Java**
 
-Here are some ideas to get you started:
+I build tools for exploring codebases and share my experiments with Docker and Java.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[Connect with me on LinkedIn](https://www.linkedin.com/in/meet-malaviya01/)
+
+## Featured project
+
+### [RepoMapper](https://github.com/macyman1/repo-mapper)
+
+An interactive map of a GitHub repository. Follow imports in a dependency graph, open source files from graph nodes, and generate optional AI summaries for unfamiliar files.
+
+**Built with** Next.js · TypeScript · React Flow · Dagre
+
+## More from my GitHub
+
+- [**Docker Works**](https://github.com/macyman1/docker-works) — Docker experiments with Caddy round-robin load balancing and a containerized Python script.
+- [**Java Data Structures**](https://github.com/macyman1/java-ds) — Java implementations of linked lists, stacks, and sorting algorithms, plus object-oriented programming exercises.
+- [**LeetCode Practice**](https://github.com/macyman1/dsa) — Solutions organized by topic, including binary search, hash tables, and dynamic programming.
